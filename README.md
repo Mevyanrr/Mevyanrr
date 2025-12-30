@@ -1,44 +1,12 @@
 <h1 align="center">
-<svg width="600" viewBox="0 0 600 80">
-  <defs>
-    <linearGradient id="bluesky1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9CC9FF"/>
-      <stop offset="100%" stop-color="#2C8EF0"/>
-    </linearGradient>
-  </defs>
-
-  <text x="50%" y="50%"
-        text-anchor="middle"
-        dominant-baseline="middle"
-        font-size="42"
-        font-family="Segoe UI, Arial"
-        fill="url(#bluesky1)">
-    I'm Mevya
-  </text>
-</svg>
+  I'm Mevya
 </h1>
 
 <h2 align="center">
-<svg width="600" viewBox="0 0 600 80">
-  <defs>
-    <linearGradient id="bluesky2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9CC9FF"/>
-      <stop offset="100%" stop-color="#2C8EF0"/>
-    </linearGradient>
-  </defs>
-
-  <text x="50%" y="50%"
-        text-anchor="middle"
-        dominant-baseline="middle"
-        font-size="32"
-        font-family="Segoe UI, Arial"
-        fill="url(#bluesky2)">
-    Welcome to my GitHub
-  </text>
-</svg>
+Welcome to my GitHub 
 </h2>
 
-<h4 align="center" style="color:#2C8EF0">
+<h4 align="center">
 👩‍💻 Mobile Engineering • ✨ Continuous Learning • 🚀 Building Projects
 </h4>
 
